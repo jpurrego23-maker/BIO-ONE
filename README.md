@@ -36,11 +36,10 @@ interpretation, and data storytelling.
 
 -   **Power BI and dashboard design:** organizing report pages,
     selecting KPIs, and presenting business performance through
-    visualizations. See the [dashboard PDF](BI-ONE%20DASH%20BOARD.pdf).
+    visualizations. 
 -   **Business and KPI analysis:** interpreting revenue, completed
     records, average job value, lead sources, service performance, and
-    recorded profitability. See the [final
-    presentation](BioOne_Final_Presentation.pptx).
+    recorded profitability. 
 -   **Data visualization and storytelling:** turning analytical results
     into clear messages and practical business recommendations.
 -   **Analytical interpretation:** comparing measures together,
