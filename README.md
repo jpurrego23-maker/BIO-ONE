@@ -75,25 +75,11 @@ interpretation, and data storytelling.
     
 ## How to navigate this repository
 
-  -----------------------------------------------------------------------------
-  File                                            What it contains
-  ----------------------------------------------- -----------------------------
-  [Dashboard PDF](BI-ONE%20DASH%20BOARD.pdf)      A view of the Power BI
-                                                  dashboard and its business
-                                                  performance visuals.
-
-  [Final                                          A summary of the business
-  presentation](BioOne_Final_Presentation.pptx)   problem, analytical findings,
-                                                  and recommendations.
-  -----------------------------------------------------------------------------
-
-The editable Power BI file and detailed final report were also part of
-the course project. **Before making either one publicly available, check
-that the Power BI file does not contain embedded customer-level data and
-confirm that the report itself is approved for public release.** The
-final report is labelled confidential, so it should remain in the course
-submission unless the client has approved that exact document for public
-sharing.
+- README: Provides an overview of the project, my contributions, technical skills, and key findings.
+- Power BI Dashboard: Contains the interactive dashboard developed to explore revenue, sales trends, KPIs, and service performance.
+- Dashboard PDF: Provides a visual overview of the dashboard without requiring Power BI.
+- Final Report: Presents the methodology, analytical findings, business recommendations, and project limitations.
+- Final Presentation: Summarizes the most relevant findings and recommendations communicated to the business partner.
 
 ## Privacy, scope, and responsible interpretation
 
